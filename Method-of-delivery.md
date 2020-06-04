@@ -1,4 +1,4 @@
-I) Synchronous
+I) Synchronous sessions
 
 a) Live sessions: 
 It allows an interactive exchange with participants. 
@@ -11,7 +11,8 @@ Then will be recorded to be re-included into OpenedX Platform to use:
 - Participants video off
 -  Setting up the chat box so that either it is disabled, or questions are only visible by the main host if needed. Hence it does not disturb the session.
 
-II) Asynchronous sessions: meaning pre-recorded 
-Participants will have access to them at any time. 
-This can for instance include demo. 
-Including pre-recorded sessions is also a good way to free some time for instance online support.
+II) Asynchronous sessions
+
+These pre-recorded sessions allow more flexibility. Participants will have access to them at any time. 
+
+It is also a good way to free some time for instance online support.

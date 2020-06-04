@@ -7,3 +7,6 @@ a) Discussion forums, chats
 
 b) Video conferencing 
 Platform: Zoom
+
+
+

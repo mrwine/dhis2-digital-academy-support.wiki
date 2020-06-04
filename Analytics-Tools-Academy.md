@@ -1,4 +1,4 @@
-# Content to be sequenced
+## Content to be sequenced
 
 * If BNA is not used by the countries in the region, it might worth removing it from the programme;
 * Self-paced sessions with instructor live support: DHIS2 analytics - upgrades and new features; DHIS2 Analytics Tools Demo; WHO Data Quality Tool; _to be completed_

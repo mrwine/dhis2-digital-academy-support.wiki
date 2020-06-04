@@ -1,9 +1,13 @@
-1) Learning resources on OpenedX: Documents, PowerPoint presentations, videos or audio files
+I) Learning resources on OpenedX
+
+For Documents, PowerPoint presentations, videos or audio files
+
 Platform: OpenedX or Moodle
 
-2) Communication tools:
+II) Communication tools
+
 a) Discussion forums, chats
-- Platforms: Zoom or Open edX or Slack
+- Platforms: Zoom or OpenedX or Slack
 
 b) Video conferencing 
 Platform: Zoom

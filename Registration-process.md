@@ -2,7 +2,7 @@ If the onsite Academy for the same region and same specialization had already fe
 
 - Ceiling number for the total number of participants to be determined with UiO
 
-Participants' registration 
+I) Participants' registration 
 
 - Step 1: Once registered, HISP group will send a commitment note which will mention the nature of the training, duration and modalities of participation. This commitment note aims at explaining to the participants the prerequisites and rules they need to comply with in order to get the official DHIS2 certificates at the end of the digital Academy.
 

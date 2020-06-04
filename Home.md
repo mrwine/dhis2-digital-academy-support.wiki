@@ -1,4 +1,4 @@
-# Digital DHIS2 Academies 
+## Digital DHIS2 Academies 
 
 These Academies reach a wider target audience by engaging our users who cannot attend onsite trainings because of the current 
 travel restrictions. Other challenges may also prevent learners from attending:

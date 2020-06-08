@@ -16,6 +16,8 @@ Sessions can be recorded on the cloud for easier integration into OpenedX
 Important to have a facilitator on the deck supporting participants while they are doing exercises for instance; or Q&A sessions
 - Platform for documentation, forum discussions, assignments: OpenedX
 
+## Learning material
+
 If we are not able to provide for a server on time, then the below links  to access the different instances can be used:
 
 WHO Aggregate Packages Trainingland on 2.34

@@ -37,3 +37,7 @@ Scorecard Dev:scorecard-dev.dhis2.org
 Online link : scorecard-dec.dhis2.org
 Login:admin/District1#
 
+## Agenda
+Temporary* agenda is available here: https://docs.google.com/document/d/1MwQimKr-BjkVkA7ITaJxwsN7Fm0QZFYhaHzZ65kkA2U/edit?ts=5ecfd1ca
+
+*Double check with Shurajit and UiO that this is the latest version before using

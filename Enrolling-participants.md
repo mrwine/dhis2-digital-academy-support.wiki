@@ -4,7 +4,7 @@ The digitalised course restricts enrollment to invitation by the course staff. T
 
 The registration procedure is done on the **Membership** tab of the **Instructor** Dashboard of the course.
 
-![Batch Enrollment](../../assets/images/batch-enrollment.png)
+![Batch Enrollment](/../assets/images/batch-enrollment.png)
 
 Below, we describe 2 ways to enroll and notify participants.
 

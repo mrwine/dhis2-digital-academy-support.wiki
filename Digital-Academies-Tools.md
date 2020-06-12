@@ -4,7 +4,11 @@
 
 Sessions can be recorded on the cloud for easier integration into OpenedX
 
+We will provide a short course on OpenedX
+
 - Platform for online support: Zoom
+
+We will provide a short course on Zoom
 
 Important to have a facilitator on the deck supporting participants while they are doing exercises for instance; or live Q&A sessions
 

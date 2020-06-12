@@ -29,22 +29,26 @@ The course should now appear on your academy.dhis2.org dashboard.
 To start accessing course materials, please visit  
 https://academy.dhis2.org/courses/course-v1:{organization}+{course_number}+{course_run}/
 
-\----  
+----  
 This email was automatically sent from academy.dhis2.org to %%USER_FULLNAME%%
 ```
 
- If the invited participant doesn't have an account yet, she will be listed under **Successfully sent enrollment emails to the following users. They will be enrolled once they register:**
+If the invited participant doesn't have an account yet, she will be listed under **Successfully sent enrollment emails to the following users. They will be enrolled once they register:**
 
-> Subject: You have been invited to register for {course name}
->
-> Dear student,
->
-> You have been invited to join {course name} at academy.dhis2.org by a member of the course staff.
->
-> To finish your registration, please visit https://academy.dhis2.org/register and fill out the registration form making sure to use {user email} in the E-mail field. To start accessing course materials, please visit https://academy.dhis2.org/courses/course-v1:{organization}+{course_number}+{course_run}/
->
-> \----  
-> This email was automatically sent from academy.dhis2.org to {user email}
+Subject: You have been invited to register for {course name}
+
+Dear student,
+
+You have been invited to join {course name} at academy.dhis2.org by a member of the course staff.
+
+To finish your registration, please visit https://academy.dhis2.org/register and fill out the  
+registration form making sure to use {user email} in the E-mail field. To start accessing course  
+materials, please visit  
+https://academy.dhis2.org/courses/course-v1:{organization}+{course_number}+{course_run}/
+
+----  
+This email was automatically sent from academy.dhis2.org to {user email}
+```
 
 ## Alternative Procedure
 

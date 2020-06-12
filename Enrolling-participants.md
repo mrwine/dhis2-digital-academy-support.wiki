@@ -26,7 +26,7 @@ If the enrollment is successful and the invited participant already has an accou
 >
 > To start accessing course materials, please visit https://academy.dhis2.org/courses/course-v1:{organization}+{course number}+{course run}/
 >
-> ----
+> ```----```
 > This email was automatically sent from academy.dhis2.org to %%USER_FULLNAME%%
 
  If the invited participant doesn't have an account yet, she will be listed under **Successfully sent enrollment emails to the following users. They will be enrolled once they register:**
@@ -39,7 +39,7 @@ If the enrollment is successful and the invited participant already has an accou
 >
 > To finish your registration, please visit https://academy.dhis2.org/register and fill out the registration form making sure to use {user email} in the E-mail field. To start accessing course materials, please visit https://academy.dhis2.org/courses/course-v1:{organization}+{course number}+{course run}/
 >
-> ----
+> ```----```
 > This email was automatically sent from academy.dhis2.org to {user email}
 
 ## Alternative Procedure

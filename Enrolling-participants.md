@@ -35,6 +35,7 @@ This email was automatically sent from academy.dhis2.org to %%USER_FULLNAME%%
 
 If the invited participant doesn't have an account yet, she will be listed under **Successfully sent enrollment emails to the following users. They will be enrolled once they register:**
 
+```
 Subject: You have been invited to register for {course name}
 
 Dear student,

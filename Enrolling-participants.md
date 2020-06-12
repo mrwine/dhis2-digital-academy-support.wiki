@@ -23,9 +23,11 @@ Subject: You have been enrolled in {course name}
 
 Dear %%USER_FULLNAME%%,
 
-you have been enrolled in {course name} at academy.dhis2.org by a member of the course staff. The course should now appear on your academy.dhis2.org dashboard.
+you have been enrolled in {course name} at academy.dhis2.org by a member of the course staff.  
+The course should now appear on your academy.dhis2.org dashboard.
 
-To start accessing course materials, please visit https://academy.dhis2.org/courses/course-v1:{organization}+{course_number}+{course_run}/
+To start accessing course materials, please visit  
+https://academy.dhis2.org/courses/course-v1:{organization}+{course_number}+{course_run}/
 
 \----  
 This email was automatically sent from academy.dhis2.org to %%USER_FULLNAME%%

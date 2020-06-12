@@ -18,7 +18,7 @@ The fastest and simplest is to:
 
 If the enrollment is successful and the invited participant already has an account on academy.dhis2.org, her email address will be listed under the section **Successfully enrolled and sent email to the following users:** and the following email (not editable for now) will be sent:
 
-```
+```email
 Subject: You have been enrolled in {course name}
 
 Dear %%USER_FULLNAME%%,
@@ -35,7 +35,7 @@ This email was automatically sent from academy.dhis2.org to %%USER_FULLNAME%%
 
 If the invited participant doesn't have an account yet, she will be listed under **Successfully sent enrollment emails to the following users. They will be enrolled once they register:**
 
-```
+```email
 Subject: You have been invited to register for {course name}
 
 Dear student,
@@ -65,6 +65,3 @@ You may want to either send another text, or send an html mail or even send a ma
 If the enrollment is successful and the invited participant already has an account on academy.dhis2.org, her email address will be listed under the section **Successfully enrolled the following users:** and if she doesn't have an account yet, she will be listed under **These users will be enrolled once they register:**
 
 You can then copy/paste the lists to use them with an application such as MailChimp.
-
-
-

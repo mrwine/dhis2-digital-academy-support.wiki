@@ -1,16 +1,21 @@
-I) Synchronous sessions
+# Method of delivery
 
-a) Live sessions: 
-It allows an interactive exchange with participants. 
-Platform: zoom
+## Synchronous sessions
 
-Then will be recorded to be re-included into OpenedX Platform to use: 
+### Live sessions
 
- * Advices on how to use Zoom available here: https://github.com/mrwine/dhis2-digital-academy-support/blob/master/Documentation/Check-list%20before%20Academy%20starts.md
+It allows an interactive exchange with participants.
 
-II) Asynchronous sessions
+* Platform: zoom
 
-These pre-recorded sessions allow more flexibility. Participants will have access to them at any time. 
+Then will be recorded to be re-included into OpenedX Platform to use:
+
+* Advices on how to use Zoom available in [this checklist](../../blob/master/Documentation/Check-list%20before%20Academy%20starts.md)
+
+## Asynchronous sessions
+
+These pre-recorded sessions allow more flexibility. Participants will have access to them at any time.
 
 It is also a good way to free some time for instance online support.
-Platform: OpenedX
+
+* Platform: OpenedX

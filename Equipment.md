@@ -1,5 +1,6 @@
+# Equipment
 
-I)  Server set up
+## Server set up
 
 2 options:
 
@@ -7,10 +8,10 @@ I)  Server set up
 
 Or
 
-* HISP partner's own server 
+* HISP partner's own server
 
-II) Database for exercices, trainingland
+## Database for exercices, trainingland
 
-III) Content uploaded on OpenedX
+## Content uploaded on OpenedX
 
-IV) Zoom set up
+## Zoom set up

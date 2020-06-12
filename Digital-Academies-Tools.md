@@ -11,7 +11,7 @@ Important to have a facilitator on the deck supporting participants while they a
 - Platform for documentation, PowerPoint presentations, videos or audio files, forum discussions, assignments: OpenedX
 
 
-Your check-list is available here: https://github.com/mrwine/dhis2-digital-academy-support/blob/master/Documentation/Check-list%20before%20Academy%20starts.md
+Your check-list to use before connecting for the first Live session available here: https://github.com/mrwine/dhis2-digital-academy-support/blob/master/Documentation/Check-list%20before%20Academy%20starts.md
 
 
 

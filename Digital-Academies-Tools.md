@@ -4,12 +4,12 @@
 Sessions can be recorded on the cloud for easier integration into OpenedX
 
 - Platform for online support: Zoom
-Important to have a facilitator on the deck supporting participants while they are doing exercises for instance; or Q&A sessions
+Important to have a facilitator on the deck supporting participants while they are doing exercises for instance; or live Q&A sessions
 
 - Platform for documentation, PowerPoint presentations, videos or audio files, forum discussions, assignments: OpenedX
 
 
-
+Your check-list is available here: https://github.com/mrwine/dhis2-digital-academy-support/blob/master/Documentation/Check-list%20before%20Academy%20starts.md
 
 
 

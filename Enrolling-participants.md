@@ -18,16 +18,18 @@ The fastest and simplest is to:
 
 If the enrollment is successful and the invited participant already has an account on academy.dhis2.org, her email address will be listed under the section **Successfully enrolled and sent email to the following users:** and the following email (not editable for now) will be sent:
 
-> Subject: You have been enrolled in {course name}
->
-> Dear %%USER_FULLNAME%%,
->
-> you have been enrolled in {course name} at academy.dhis2.org by a member of the course staff. The course should now appear on your academy.dhis2.org dashboard.
->
-> To start accessing course materials, please visit https://academy.dhis2.org/courses/course-v1:{organization}+{course_number}+{course_run}/
->
-> \----  
-> This email was automatically sent from academy.dhis2.org to %%USER_FULLNAME%%
+```
+Subject: You have been enrolled in {course name}
+
+Dear %%USER_FULLNAME%%,
+
+you have been enrolled in {course name} at academy.dhis2.org by a member of the course staff. The course should now appear on your academy.dhis2.org dashboard.
+
+To start accessing course materials, please visit https://academy.dhis2.org/courses/course-v1:{organization}+{course_number}+{course_run}/
+
+\----  
+This email was automatically sent from academy.dhis2.org to %%USER_FULLNAME%%
+```
 
  If the invited participant doesn't have an account yet, she will be listed under **Successfully sent enrollment emails to the following users. They will be enrolled once they register:**
 

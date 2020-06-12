@@ -9,7 +9,7 @@ Facilitators shall represent the region so collaboration with other HISP partner
 
 - A least facilitator for live events
 
-- At least : 1 facilitator for digital support: the one participants will approach with any questions; so has to be available throughout the course and respond to questions as quickly as possible so that participants can proceed with their work and remain motivated
+- At least : 1 facilitator for digital support: the one participants will approach with any questions; 
 
 - If group sessions: 1 facilitator per group is advised
 

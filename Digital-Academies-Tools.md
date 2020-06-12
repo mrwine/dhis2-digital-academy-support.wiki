@@ -1,6 +1,7 @@
 ## Learning and communication Platforms
 
 - Platform for live sessions and video conferencing: Zoom
+
 Sessions can be recorded on the cloud for easier integration into OpenedX
 
 - Platform for online support: Zoom

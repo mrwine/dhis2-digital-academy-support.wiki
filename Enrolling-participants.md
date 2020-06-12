@@ -24,7 +24,7 @@ If the enrollment is successful and the invited participant already has an accou
 >
 > you have been enrolled in {course name} at academy.dhis2.org by a member of the course staff. The course should now appear on your academy.dhis2.org dashboard.
 >
-> To start accessing course materials, please visit https://academy.dhis2.org/courses/course-v1:{organization}+{course number}+{course run}/
+> To start accessing course materials, please visit https://academy.dhis2.org/courses/course-v1:{organization}+{course_number}+{course_run}/
 >
 > \----
 >
@@ -38,10 +38,9 @@ If the enrollment is successful and the invited participant already has an accou
 >
 > You have been invited to join {course name} at academy.dhis2.org by a member of the course staff.
 >
-> To finish your registration, please visit https://academy.dhis2.org/register and fill out the registration form making sure to use {user email} in the E-mail field. To start accessing course materials, please visit https://academy.dhis2.org/courses/course-v1:{organization}+{course number}+{course run}/
+> To finish your registration, please visit https://academy.dhis2.org/register and fill out the registration form making sure to use {user email} in the E-mail field. To start accessing course materials, please visit https://academy.dhis2.org/courses/course-v1:{organization}+{course_number}+{course_run}/
 >
-> \----
->
+> \----  
 > This email was automatically sent from academy.dhis2.org to {user email}
 
 ## Alternative Procedure

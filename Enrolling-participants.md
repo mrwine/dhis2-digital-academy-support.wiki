@@ -18,7 +18,6 @@ The fastest and simplest is to:
 
 If the enrollment is successful and the invited participant already has an account on academy.dhis2.org, her email address will be listed under the section **Successfully enrolled and sent email to the following users:** and the following email (not editable for now) will be sent:
 
-> ```
 > Subject: You have been enrolled in {course name}
 >
 > Dear %%USER_FULLNAME%%,
@@ -42,7 +41,6 @@ If the enrollment is successful and the invited participant already has an accou
 >
 > ----
 > This email was automatically sent from academy.dhis2.org to {user email}
-> ```
 
 ## Alternative Procedure
 

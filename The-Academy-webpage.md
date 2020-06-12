@@ -1,7 +1,6 @@
 The Digital Academy website does not change much from the onsite Academies except few more information to be added:
 
-- Commitment notes required from participants
-- Agenda
+- Agenda (if possible)
 
 a) Advantages of the digital workshop
 - Free of charge

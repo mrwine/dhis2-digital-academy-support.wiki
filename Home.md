@@ -9,3 +9,10 @@ travel restrictions. Other challenges may also prevent learners from attending:
 * Restricted in their mobility because of security reasons;
 
 This repository is a work in progress.
+
+-------------------------
+
+Academy project tracking system: We are using the following Academy project tracking system. We are using Trello and we advise that you create an account on Trello: https://trello.com/signup
+
+ Here is an example of the folder that we will be creating for your Academy: https://trello.com/b/MNiNbC06/outils-danalyse-tracking-system
+

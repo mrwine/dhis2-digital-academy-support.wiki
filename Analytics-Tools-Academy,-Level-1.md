@@ -22,12 +22,12 @@
 
 If we are not able to provide for a server on time, then the below links  to access the different instances can be used:
 
-* WHO Aggregate Packages Trainingland on 2.34
-* WHO data quality on 233.3 (Leave it on this version, there are some bugs in 234+ with this DQ tool)
-* Sierra Leone Play demo on 234 (for metadata review session)
-* Scorecard Dev:scorecard-dev.dhis2.org
+* [WHO Aggregate Packages Trainingland on 2.34](http://academy.demos.dhis2.org/analytics)
+* [WHO data quality on 2.33.3](http://who.dhis2.org/dq) (*Leave it on this version, there are some bugs in 234+ with this DQ tool*)
+* [Sierra Leone Play demo on 234](http://academy.demos.dhis2.org/metadata) (*for metadata review session*)
+* [Scorecard Dev](http://academy.demos.dhis2.org/scorecard)
 
-Please ontact the academy support team to get access details and credentials
+Please contact the academy support team (Alice, Matthieu or Shurajit) to get credentials.
 
 ## Agenda
 

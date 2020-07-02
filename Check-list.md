@@ -35,16 +35,18 @@ Using a wire connection when hosting or presenting during an Academy as the conn
 - Using headset
 
 ### Other details
-No background noise
-Being isolated in a room
-Preferably having a headset
+- No background noise
+- Being isolated in a room
+- Preferably having a headset
+
 Full guidelines on Zoom available on: https://docs.google.com/document/d/1d-BbgvAj5zOnLfWR2d_9_qyxMf2sseOIcXmkHDSR0hU/edit?usp=sharing
+
 Openedx
- Beginning and ending date of the course is set - up
- Time set up for the course to be visible for participants
- Access to the course on registration
- Participants are pre-registered manually on OpenedX: email addresses to be included
- Send a registration message to the participants with the link of the course. - Those needing to create an account would need to create one
- Participants would need to know what time to connect on OpenedX
- UiO gave you access to DHIS2 YouTube channel to upload all the videos
- Exercices in downloadable format ready
+- Beginning and ending date of the course is set - up
+- Time set up for the course to be visible for participants
+- Access to the course on registration
+- Participants are pre-registered manually on OpenedX: email addresses to be included
+- Send a registration message to the participants with the link of the course. - Those needing to create an account would need to create one
+- Participants would need to know what time to connect on OpenedX
+- UiO gave you access to DHIS2 YouTube channel to upload all the videos
+ - Exercices in downloadable format ready

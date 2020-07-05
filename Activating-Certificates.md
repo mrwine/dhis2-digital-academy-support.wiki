@@ -36,11 +36,11 @@ Make sure that:
 1. When the edits are done, click the **Preview** button to check the results.
 1. When satisfied with the certificate, click the **Activate** button
 
-!!! **Note**
-If the **Certificates** item is not available in the **Settings** dropdown mwnu, you can either go to 'Advanced Settings' and set `Certificate Web/HTML View Enabled` as `true` or drop a line to the support team
+> **Note**
+> If the **Certificates** item is not available in the **Settings** dropdown mwnu, you can either go to 'Advanced Settings' and set `Certificate Web/HTML View Enabled` as `true` or drop a line to the support team
 
-!!! **Important**
-Make sure that you have set an closing date to your course as the certificate will be accessible to the participant when this date is passed.
+> **Important**
+> Make sure that you have set an closing date to your course as the certificate will be accessible to the participant when this date is passed.
 
 ### In the Instructor Dashboard
 

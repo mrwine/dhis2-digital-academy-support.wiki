@@ -2,7 +2,7 @@
 
 ## Password
 
-* ask the learner to do it herself or
+* ask the participant to do it herself or
 * go to the [**Sign In**](https://academy.dhis2.org/login) page of the online academy click the **Forgot Password?** link and enter the participant's email address
 * Click the **Reset my password** button
 
@@ -11,9 +11,9 @@
 * **Instructor** > **Data Download** and click the **List enrolled students' profile information** button
 * Alternatively you can download the list in .csv format by clicking the **Download profile information as a CSV**
 
-## Re-opening an assignement for late submission
+## Re-opening an assignment for late submission
 
-It is not possible to re-open assignements for submission when the due date (and Grace Period on Deadline) are over. If the participant does not qualify for a certificate, exception can be given (see section **Setting exceptions to generate certificates**)
+It is not possible to re-open assignments for submission when the due date (and Grace Period on Deadline) are over. If the participant does not qualify for a certificate, exception can be given (see section **Setting exceptions to generate certificates**)
 
 ## Setting exceptions to generate certificates
 

@@ -14,4 +14,4 @@ Important to have a facilitator on the deck supporting participants while they a
 
 * Platform for documentation, PowerPoint presentations, videos or audio files, forum discussions, assignments: OpenedX
 
-Use this checklist (https://github.com/mrwine/dhis2-digital-academy-support/wiki/Check-list-for-Zoom-and-OpenedX) before connecting for the first Live session.
+Use the [Zoom and open edX checklist](https://github.com/mrwine/dhis2-digital-academy-support/wiki/Check-list-for-Zoom-and-OpenedX) before connecting for the first Live session.

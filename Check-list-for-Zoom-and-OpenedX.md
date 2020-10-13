@@ -1,8 +1,25 @@
 # Check-list for Zoom and OpenedX
 
+## LTI integration (for course support)
+
+* Make sure you are logged into Studio
+* Select unit you want LTI displayed
+* Add new component via advanced LTI Consumer - if the LTI Consumer is not available, please add it via the "advanced settings" 
+
+### Activating LTI for your course
+
+* In "advanced settings" - "Advanced module" list add `lti_comsumer` in the brackets
+
+* "In advanced settings" - "LTI Passports" add `<zoom:LTI key>:<LTI secret>`
+LTI key and LTI secret can be found in the https://applications.zoom.us/home/lti/rich/credential, LTI credentials. 
+* Edit the session. In the custom paramenters, add this in the brackets: "instructor_email=academy@dhis2.org"
+if you need to change intructor email, add the domain to "Approved Domains" in https://applications.zoom.us/home/lti/rich/credential 
+
+## Other procedures
+
 ### Facilitators' team profile set up on Zoom
 
-Differences between the different roles: https://support.zoom.us/hc/en-us/articles/360040324512-Roles-in-a-meeting a. Who is the main host b. Who are the co-hosts c. Will you need any participants to share their screen at some point? If yes, then the easier way is to temporarily set up this participant as a co-host
+Differences between the different roles: https://support.zoom.us/hc/en-us/articles/360040324512-Roles-in-a-meeting a. Who is the main host b. Who are the co-hosts c. Will you need any participants to share their screen at some point? If yes, then the easier way is to temporarily set up this participant as a co-host 
 
 Only the host can: a. Assign participants to breakout rooms b. Can organise polls c. End meeting d. Promote participant to host or co-host e. Live stream on social media (if accounts allow)
 

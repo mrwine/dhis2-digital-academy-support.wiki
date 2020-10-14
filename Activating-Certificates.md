@@ -1,10 +1,10 @@
 # Activating Certificates
 
-Participants will get an official certificate only if attending all the sessions and completing the assignments on time. The method of delivery will not be mentioned on the certificate.
+Participants will get an official completion certificate only if attending all the sessions and completing the assignments on time. The method of delivery will not be mentioned on the certificate.
 
-Participants who reached the pass grade will be able to access their certificates in the **Progress** tab once the course is closed.
+Participants who reached the pass grade of 70% will be able to access their certificates in the **Progress** tab once the course is closed.
 
-Here is a exemple of a certificate generated on the DHIS2 Online Academy:
+Here is a example of a certificate generated on the DHIS2 Online Academy:
 
 ![Example of a certificate](https://github.com/mrwine/dhis2-digital-academy-support/blob/master/assets/images/certificate-example.png)
 

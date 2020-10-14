@@ -2,6 +2,10 @@
 
 ## LTI integration (for course support)
 
+So far, the LTI integration is set up by the DHIS2 Digital Learning Support Team. Go directly to the second section "Managing Zoom" further down.
+
+If it has been agreed that you are in charge of the integration, here are the main steps:
+
 * Make sure you are logged into Studio
 * Select unit you want LTI displayed
 * Add new component via advanced LTI Consumer - if the LTI Consumer is not available, please add it via the "advanced settings" 
@@ -15,7 +19,7 @@ LTI key and LTI secret can be found in the https://applications.zoom.us/home/lti
 * Edit the session. In the custom paramenters, add this in the brackets:   
 if you need to change intructor email, add the domain to "Approved Domains" in https://applications.zoom.us/home/lti/rich/credential 
 
-## Other procedures
+## Setting up Zoom
 
 ### Facilitators' team profile set up on Zoom
 

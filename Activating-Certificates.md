@@ -30,6 +30,10 @@ Make sure that:
 
 ### In Studio
 
+So far, this step is done by the DHIS2 Digital Learning Support Team. You will make sure to send the above requested information to the Team before the Academy ends.
+
+If it has been agreed with the Digital Learning Support Team that you are in charge of the certificates' generation, please see below the different steps. 
+
 1. Click the **Certificates** item in the **Settings** dropdown menu
 1. Make sure that the certificate is deactivated. You should be able to read the **Activate** button
 1. Click the **Edit** button next to 'Certificates Details' to edit the details of each of the signatories
@@ -37,7 +41,7 @@ Make sure that:
 1. When satisfied with the certificate, click the **Activate** button
 
 > **Note**
-> If the **Certificates** item is not available in the **Settings** dropdown mwnu, you can either go to 'Advanced Settings' and set `Certificate Web/HTML View Enabled` as `true` or drop a line to the support team
+> If the **Certificates** item is not available in the **Settings** dropdown menu, you can either go to 'Advanced Settings' and set `Certificate Web/HTML View Enabled` as `true` or drop a line to the support team
 
 > **Important**
 > Make sure that you have set an closing date to your course as the certificate will be accessible to the participant when this date is passed.

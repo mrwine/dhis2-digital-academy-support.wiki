@@ -6,11 +6,11 @@ Sessions can be recorded on the cloud for easier integration into OpenedX
 
 We will provide a short course on OpenedX
 
-* Platform for online support: Zoom
+* Platform for online support: Zoom or Moodle
 
 We will provide a short course on Zoom
 
-Important to have a facilitator on the deck supporting participants while they are doing exercises for instance; or live Q&A sessions
+Important to have a facilitator on the deck supp.orting participants while they are doing exercises for instance; or live Q&A sessions
 
 * Platform for documentation, PowerPoint presentations, videos or audio files, forum discussions, assignments: OpenedX
 

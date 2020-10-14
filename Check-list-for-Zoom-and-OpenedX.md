@@ -2,7 +2,7 @@
 
 ## LTI integration (for course support)
 
-So far, the LTI integration is set up by the DHIS2 Digital Learning Support Team. Go directly to the second section "Managing Zoom" further down.
+So far, the LTI integration is set up by the DHIS2 Digital Learning Support Team. Go directly to the second section "Setting up Zoom" further down.
 
 If it has been agreed that you are in charge of the integration, here are the main steps:
 

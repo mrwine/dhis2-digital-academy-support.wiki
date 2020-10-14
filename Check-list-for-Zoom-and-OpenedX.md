@@ -30,7 +30,7 @@ Only the host can: a. Assign participants to breakout rooms b. Can organise poll
 Assign a host or moderator for each sessions to moderate any chat functionalities of your video platform, assist in Q&A, and provide back up and technical support for speakers and attendees.
 
 ### Links to videoconferencing
-Make sure video or webinar links to each session are readily accessible so no one needs to search frantically during the event.
+Make sure video or webinar links to each session are readily accessible so no one needs to search frantically during the event. The link should remain the same for the entire Academy.
 
 ### Checking the sharing screen function
 a) Is the host able to share his screen? 
@@ -41,16 +41,16 @@ Will you need break-out rooms?
 a) Do you have the participants list per break-out room?
 
 ### Internet connection
-Using a wire connection when hosting or presenting during an Academy as the connection is more stable and a better bandwith
+Using a wire connection when hosting or presenting during an Academy as the connection is more stable and a better bandwidth.
 
 ### Zoom set up
 - Waiting room is enabled
 - Participants cannot unmute themselves
 
-- Chat discussion. several options: a) Disabled so that you will not be disturbed during your session or b) Enabled but participants can send message only to the host or c)Enabled and participanst can send messages that all the attendees and facilitators can see and reply to.
+- Chat discussion. several options: a) Disabled so that you will not be disturbed during your session or b) Enabled but participants can send message only to the host or c)Enabled and participants can send messages that all the attendees and facilitators can see and reply to.
 
 ### Recording
-- Is the host ready to record the session?
+- The Digital Learning Development team member should be assigned to your session and will be in charge of organising the recordings.
 - Microphone check-up
 - Are the host and co-hosts microphones working well?
 - Using headset
@@ -58,11 +58,15 @@ Using a wire connection when hosting or presenting during an Academy as the conn
 ### Other details
 - No background noise
 - Being isolated in a room
-- Preferably having a headset
 
 Full guidelines on Zoom available on: https://docs.google.com/document/d/1d-BbgvAj5zOnLfWR2d_9_qyxMf2sseOIcXmkHDSR0hU/edit?usp=sharing
 
-Openedx
+## OpenedX
+
+So far, OpenedX configuration is done by the DHIS2 Digital Learning Support Team.
+
+Please make sure you double check the below:
+
 - Beginning and ending date of the course is set - up
 - Time set up for the course to be visible for participants
 - Access to the course on registration

@@ -8,11 +8,11 @@
 
 ### Activating LTI for your course
 
-* In "advanced settings" - "Advanced module" list add `lti_comsumer` in the brackets
+* In "advanced settings" - "Advanced module" list add `"lti_consumer"` in the brackets (with "")
 
-* "In advanced settings" - "LTI Passports" add `<zoom:LTI key>:<LTI secret>`
+* "In advanced settings" - "LTI Passports" add `<"zoom:LTI key>:<LTI secret">`
 LTI key and LTI secret can be found in the https://applications.zoom.us/home/lti/rich/credential, LTI credentials. 
-* Edit the session. In the custom paramenters, add this in the brackets: "instructor_email=academy@dhis2.org"
+* Edit the session. In the custom paramenters, add this in the brackets:   
 if you need to change intructor email, add the domain to "Approved Domains" in https://applications.zoom.us/home/lti/rich/credential 
 
 ## Other procedures

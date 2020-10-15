@@ -1,8 +1,8 @@
-# Check-list for Zoom and OpenedX
+# Check-list for Zoom and the Learning Platform
 
 ## LTI integration (for course support)
 
-So far, the LTI integration is set up by the DHIS2 Digital Learning Support Team. Go directly to the second section "Setting up Zoom" further down.
+So far, the LTI integration is set up by the DHIS2 Digital Learning Support Team. In this case, you can go directly to the second section "Setting up Zoom" further down.
 
 If it has been agreed that you are in charge of the integration, here are the main steps:
 
@@ -61,17 +61,17 @@ Using a wire connection when hosting or presenting during an Academy as the conn
 
 Full guidelines on Zoom available on: https://docs.google.com/document/d/1d-BbgvAj5zOnLfWR2d_9_qyxMf2sseOIcXmkHDSR0hU/edit?usp=sharing
 
-## OpenedX
+## The Learning Platform: OpenedX or Moodle
 
-So far, OpenedX configuration is done by the DHIS2 Digital Learning Support Team.
+So far, the configuration is done by the DHIS2 Digital Learning Support Team.
 
 Please make sure you double check the below:
 
 - Beginning and ending date of the course is set - up
 - Time set up for the course to be visible for participants
 - Access to the course on registration
-- Participants are pre-registered manually on OpenedX: email addresses to be included
+- Participants are pre-registered manually on the Learning Platform: email addresses to be included
 - Send a registration message to the participants with the link of the course. - Those needing to create an account would need to create one
-- Participants would need to know what time to connect on OpenedX
+- Participants would need to know what time to connect on the Learning Platform
 - UiO gave you access to DHIS2 YouTube channel to upload all the videos
  - Exercices in downloadable format ready

@@ -12,6 +12,6 @@ Or
 
 ## Database for exercices, trainingland
 
-## Content uploaded on OpenedX
+## Content uploaded on OpenedX or Moodle
 
 ## Zoom set up

@@ -11,7 +11,3 @@ Or
 * HISP partner's own server
 
 ## Database for exercices, trainingland
-
-## Content uploaded on OpenedX or Moodle
-
-## Zoom set up

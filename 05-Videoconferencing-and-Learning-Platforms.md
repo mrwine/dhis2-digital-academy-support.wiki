@@ -1,5 +1,7 @@
 # Creating a new course
 
+So far, this step is done by the DHIS2 Digital Learning Support Team.
+
 ## Course set up on OpenedX (if using OpenedX)
 
 Once the course is set up, please check that in **Settings** > **Advanced settings**
@@ -76,8 +78,6 @@ Full guidelines on Zoom available on: https://docs.google.com/document/d/1d-Bbgv
 
 So far, the configuration is done by the DHIS2 Digital Learning Support Team.
 
-
-So far, this step is done by the DHIS2 Digital Learning Support Team.
 
 
 Please make sure you double check the below:

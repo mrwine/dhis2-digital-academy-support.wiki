@@ -65,6 +65,20 @@ Full guidelines on Zoom available on: https://docs.google.com/document/d/1d-Bbgv
 
 So far, the configuration is done by the DHIS2 Digital Learning Support Team.
 
+# Creating a new course
+
+So far, this step is done by the DHIS2 Digital Learning Support Team.
+
+## Defining early parameters on OpenedX (if using OpenedX)
+
+Once the course is set up, please check that in **Settings** > **Advanced settings**
+
+* `Invitation Only` is set as `true` as the participants will be pre-selected then enrolled by invitation.
+* the `Course Visibility In Catalog` is set as `None` ? Else any user can see the course in the catalogue, while the `about` page has not yet been customized
+
+> **Note:**
+> When the `about` page is customized and the `invitation only` still set as `true` you can set the `Course Visibility In Catalog` back to Both to promote the fact that you are about to run digitalised academy.
+
 Please make sure you double check the below:
 
 - Beginning and ending date of the course is set - up

@@ -79,8 +79,7 @@ Full guidelines on Zoom available on: https://docs.google.com/document/d/1d-Bbgv
 So far, the configuration is done by the DHIS2 Digital Learning Support Team.
 
 
-
-Please make sure you double check the below:
+# Final checks on the Learning Platform
 
 - Beginning and ending date of the course is set - up
 - Time set up for the course to be visible for participants

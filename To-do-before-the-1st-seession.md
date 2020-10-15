@@ -6,4 +6,4 @@
   * to the ones not enrolled using the Mail chimp or personnal address
   * to the ones enrolled using open edX interface: **Instructor** > **Email**
 
-> **Note**: we recommend to send a test email to **Myself** before sending to all teh the learners.
+> **Note**: we recommend to send a test email to **Myself** before sending to all the the learners.

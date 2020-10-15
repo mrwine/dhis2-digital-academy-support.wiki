@@ -3,6 +3,7 @@
 The Digital Academy website does not change much from the onsite Academies except few more information to be added:
 
 * Agenda (if possible)
+* Attendance to each live session and completion of the assignments within the deadlines are key.
 
 ## Advantages of the digital workshop
 

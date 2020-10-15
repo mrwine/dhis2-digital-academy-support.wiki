@@ -9,4 +9,4 @@ Facilitators shall represent the region so collaboration with other HISP partner
 * At least 1 facilitator for live sessions
 \* At least : 1 facilitator for digital support: the one participants will approach with any questions;
 * If group sessions: 1 facilitator per group is advised
-* Platform specialist from UiO on the deck as well to assist
+

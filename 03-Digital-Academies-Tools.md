@@ -7,6 +7,7 @@
 
 Important to have a facilitator on the deck supporting participants while they are doing exercises for instance; or live Q&A sessions
 
-* Platform for documentation, PowerPoint presentations, videos or audio files, forum discussions, assignments: OpenedX or Moodle
+*  OpenedX or Moodle
+Platform for documentation, PowerPoint presentations, videos or audio files, forum discussions, assignments:
 
 Use the [checklist](https://github.com/mrwine/dhis2-digital-academy-support/wiki/Check-list-for-Zoom-and-OpenedX) before connecting for the first Live session.

@@ -1,0 +1,58 @@
+# Measuring learners' satisfaction
+
+You can include feedback forms to gather learners' satisfaction. This is a vast topic. We want here to start with giving you some hints based on our experience as well as the tools that are currently available in the DHIS2 Acadmey toolboxes.
+
+## Feedback at the end of a session
+
+Gathering feedback from learners is not an easy task. To increase the both the number of feedbacks and the quality, here are a few tips:
+
+* **integrate** feedback as part of the session and to allocate a few minutes to it;
+* stress that the responses and comments are **anonymous**;
+* stress that the responses and comments have **no repercution** either on the grade or on the certificate delivery;
+* highlight that this is the **best way** for the facilitators to know if a session needs to be redone.
+
+### When the course runs in academy.dhis2.org (open edX)
+
+|Item|Poll Tool|Survey|Embedded external tools|
+|---|---|---|---|
+|**Type of question**|1 question|multiple questions|1 to many questions|
+|**Type of options**|Multiple choice|Multiple choice grid|Multiple choice, multiple choice grid,linear scale|
+|**Options format**|styled text, images|limited styled text|styled text|
+|**Results**|Real time, in the course for course staff members and optionally for participants, can be exported as csv|Real time, in the course for course staff members and optionally for participants|Results can be exported as csv|
+|**Anonymous**|Yes|Yes|Yes|
+|**Comment field**|No, but a comment field can be added in an extra component|No, but a comment field can be added in an extra component|Yes|
+
+#### Polls
+
+You can include polls in your course to gather learners' feedback through one question and multiple possible answers Learners' poll screen example
+
+![Learners' poll screen example](/dhis2-digital-academy-support/assets/images/polls-student-screen.png)
+
+A a course staff members' you can view results of the poll inside the course.
+
+![Course staff members' poll screen results](https://github.com/mrwine/dhis2-digital-academy-support/blob/master/assets/images/polls-staff-result-screen.png)
+
+If the poll as been configure to display the results, the learners can them after submotting their answers.
+
+#### Survey
+
+Learners' survey screen example
+
+![]()
+
+Course staff members' survey screen results
+
+![]()
+
+#### Google Forms
+
+
+
+### When the course runs in training.dhis2.org (Moodle)
+
+TBD
+
+## Sources
+
+1. Poll Tool: [https://edx.readthedocs.io/projects/open-edx-building-and-running-a-course/en/open-release-hawthorn.master/exercises_tools/poll_question.html#poll-tool](https://edx.readthedocs.io/projects/open-edx-building-and-running-a-course/en/open-release-hawthorn.master/exercises_tools/poll_question.html#poll-tool)
+1. Survey Tool: [https://edx.readthedocs.io/projects/open-edx-building-and-running-a-course/en/open-release-hawthorn.master/exercises_tools/survey.html](https://edx.readthedocs.io/projects/open-edx-building-and-running-a-course/en/open-release-hawthorn.master/exercises_tools/survey.html)

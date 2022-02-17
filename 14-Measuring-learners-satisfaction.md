@@ -30,7 +30,7 @@ You can include polls in your course to gather learners' feedback through one qu
 
 As a course staff members' you can view results of the poll inside the course.
 
-![Course staff members' poll screen results](https://github.com/mrwine/dhis2-digital-academy-support/blob/5ab5853ce2d4304d58df9214a10abeeb760b487d/assets/images/polls-staff-results-screen.png)
+![Course staff members' poll screen results](https://github.com/mrwine/dhis2-digital-academy-support/blob/ef31e154452f509e32b5a2e2f27430e2ddd21957/assets/images/polls-staff-results-screen.png)
 
 If the poll is configured to display the results, the learners can see them after submitting their answers.
 

@@ -35,6 +35,7 @@ As a course staff members' you can view results of the poll inside the course.
 If the poll is configured to display the results, the learners can see them after submitting their answers.
 
 We suggest that you follow the steps to [add a Poll in edX Studio](https://edx.readthedocs.io/projects/open-edx-building-and-running-a-course/en/open-release-hawthorn.master/exercises_tools/poll_question.html#add-a-poll-in-edx-studio) described in the official documentation.
+
 #### Survey
 
 If you want to gather learners' feedback through more than one questions, you may want to consider using the Survery Tool. It allows you, in a multiple choice grid format, to ask several questions with the same multiple possible answers for all the questions.
